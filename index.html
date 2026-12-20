@@ -152,6 +152,10 @@ footer{text-align:center;color:var(--mute);padding:30px 22px 50px;font-size:.9re
 
 <section id="puzzle" class="rv">
   <div class="case">
+    <p class="hint" style="color:var(--gold);letter-spacing:2px;font-weight:600;">
+      ✦ PUZZLE TIME ✦
+    </p>
+    <p class="hint">A little birthday challenge awaits...</p>
     <h2 id="pTitle"></h2>
     <div id="pStory"></div>
     <div class="file" id="pFile"></div>
@@ -172,7 +176,7 @@ footer{text-align:center;color:var(--mute);padding:30px 22px 50px;font-size:.9re
 </section>
 
 <section id="reveal">
-  <div class="photo" id="photo"><img id="img" src="photo.jpg" alt="" onerror="this.remove();document.getElementById('photo').append('Put your photo here (photo.jpg)')"></div>
+  <div class="photo" id="photo"><img id="img" src="photo.jpeg" alt="" onerror="this.remove();document.getElementById('photo').append('Put your photo here (photo.jpg)')"></div>
   <h2 id="fTitle"></h2>
   <div class="final" id="fText"></div>
 </section>
@@ -191,28 +195,61 @@ footer{text-align:center;color:var(--mute);padding:30px 22px 50px;font-size:.9re
 <script>
 /* ================= EDIT EVERYTHING HERE ================= */
 const CONFIG = {
-  name: "Her Name",
-  from: "Your Name",
-  tabTitle: "Happy Birthday",
-  subtitle: "Scroll down. There is something for you to make first.",
+ name: "Batriesya",
+  from: "Ikwan",
+  tabTitle: "Happy Birthday, Batriesya",
+  subtitle: "A little something I made for you. Take your time.",
 
   sorry: {
-    title: "About what happened",
+    title: "A little something I want you to know",
     paragraphs: [
-      "I know we had a gaduh, and I know it hurt more than the argument itself.",
-      "I was not trying to win. I was scared and I said things the wrong way. That is on me, and I am sorry.",
-      "I do not want your birthday to carry that weight, so I made you this instead."
+      "I know we haven't always had the easiest time with each other. We've had our arguments, misunderstandings, moments of frustration, and times when both of us just wanted to be understood.",
+      
+      "Sometimes, I get too caught up in explaining myself, proving my point, or wanting to win an argument that I forget something more important. your feelings. And I'm sorry for the times I've made you feel unheard, misunderstood, or unappreciated.",
+      
+      "I know saying sorry doesn't automatically fix everything, and I don't expect a few words to make everything disappear. But I want you to know that I acknowledge my mistakes, and there are things I still need to learn and improve.",
+      
+      "I don't want us to be two people constantly trying to win against each other. I'd rather be two people who learn how to understand each other, even when things get difficult."
     ]
   },
 
   compare: {
-    title: "Dulu vs now",
-    thenLabel: "Dulu",
-    nowLabel: "Now",
+    title: "Things I hope we can do better",
+    thenLabel: "What happens sometimes",
+    nowLabel: "What I hope for",
     rows: [
-      { topic: "When we argue", then: "I got defensive and went quiet.", now: "I stop, breathe, and listen first." },
-      { topic: "How I say sorry", then: "A short sorry, with an excuse after.", now: "A full sorry, no excuse." },
-      { topic: "How I treat you", then: "I assumed you already knew I cared.", now: "I say it, and I show it." }
+      {
+        topic: "When we argue",
+        then: "Trying so hard to prove who's right.",
+        now: "Understanding each other matters more than winning."
+      },
+      {
+        topic: "When we misunderstand",
+        then: "Assuming instead of listening.",
+        now: "Taking the time to understand before reacting."
+      },
+      {
+        topic: "When we get upset",
+        then: "Letting our emotions speak louder than we should.",
+        now: "Being more patient and careful with our words."
+      },
+      {
+        topic: "When we say sorry",
+        then: "Sometimes finding it difficult to admit our mistakes.",
+        now: "Taking responsibility and actually learning from them."
+      }
+    ]
+  },
+
+  birthday: {
+    title: "But today is about you",
+    paragraphs: [
+      "Happy Birthday, Batriesya! ❤️",
+      "I hope this new chapter of your life brings you happiness, peace, good health, endless opportunities, and everything you've been quietly wishing for.",
+      "I hope you never lose the little things that make you who you are. I hope you get to experience beautiful things, achieve the goals you've been working towards, and find reasons to smile even on the most ordinary days.",
+      "Thank you for being part of my life, for the memories we've made, the silly moments, the laughter, and even the difficult moments that have taught us something about each other.",
+      "I know we're not perfect, and neither am I. But I hope we continue growing, understanding each other, and becoming better at this whole thing called life.",
+      "Once again, happy birthday. You deserve a beautiful year ahead. Enjoy your special day!"
     ]
   },
 
@@ -248,15 +285,17 @@ const CONFIG = {
     right: "Case closed. You are too smart for me."
   },
 
-  final: {
-    title: "Happy birthday, {name}",
-    caption: "Us",
-    paragraphs: [
-      "Write your real message here. Keep it simple and honest.",
-      "Tell her one thing you love about her, and one promise you will keep.",
-      "Happy 25 December. I am glad you were born."
-    ]
-  },
+final: {
+  title: "Happy birthday, {name}",
+  caption: "A little wish for you ♡",
+  paragraphs: [
+    "Happy birthday, Batriesya. I hope this new chapter of your life brings you more happiness, peace, good health, and countless reasons to smile. May you achieve the things you've been wishing for, discover new things, and never stop believing in yourself.",
+
+    "I know we're not perfect. We have our disagreements, misunderstandings, and moments when neither of us wants to give in. But despite all that, I'm grateful for every memory we've made, every laugh we've shared, and even the little chaotic moments that make our story ours. I'm sorry for the times I let my stubbornness get in the way of understanding you. I want to keep learning how to be better, not just for us, but for you too.",
+
+    "I hope you always remember how special you are and how much you deserve to be happy. Keep being yourself and don't let the world take away that spark in you. Thank you for being part of my life. Here's to more adventures, more memories, and many more birthdays together. I am glad you were born. Happy birthday, sayang. ♡"
+  ]
+},
 
   builder: {
     title: "I donno what flower to give you",
